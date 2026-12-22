@@ -1,0 +1,21 @@
+# Personal candidate profile and uploaded CVs (never commit private data)
+config/candidate.yaml
+cv/
+*.pdf
+*.docx
+
+# Generated job search reports and intermediate scraped/normalized data
+reports/
+data/
+
+# Python cache files and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Operating system and editor metadata files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
