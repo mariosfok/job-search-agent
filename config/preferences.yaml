@@ -34,7 +34,8 @@ compensation:
 
 # Maximum allowed age (in days) since the job was posted
 freshness:
-  max_age_days: 7
+  # 30 days fits slower hiring markets such as Greece; narrow to 7 for weekly-only sweeps or raise to 35 if needed
+  max_age_days: 30
 
 # Target technical domains and non-technical roles to filter out
 fields:

@@ -9,7 +9,7 @@ All thresholds reference keys in [`config/preferences.yaml`](../config/preferenc
 ---
 
 ## 1. Freshness
-- **Config key:** `freshness.max_age_days` (default: `7`)
+- **Config key:** `freshness.max_age_days` (default: `30`)
 - **Pass:** Posted within the last `max_age_days` days from the run date.
 - **Reject:** Confirmed posting date is older than `max_age_days` days, or the listing is marked closed/expired.
 - **Missing or unclear date:** Do **not** auto-reject if the date is absent on an official company career page. Keep the job and label its date as `"unverified"` so the user can check it manually.

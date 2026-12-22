@@ -81,7 +81,7 @@ For every candidate listing discovered, capture the following fields in a JSON l
 ## 5. Execution Modes
 
 - **Weekly Mode (scheduled):**
-  - Search all 3 tiers broadly for the last `freshness.max_age_days` days (default: `7`).
+  - Search all 3 tiers broadly for the last `freshness.max_age_days` days (default: `30`).
   - Aim to collect enough raw listings to surface up to `report.max_jobs` (`15`) quality matches after filtering and deduplication.
 - **On-Demand Mode (user-triggered):**
   - Follow the same priority tiers and filters, focusing on any extra constraints the user specifies in chat (e.g., `"only AI roles today"` or `"include Athens"`).
