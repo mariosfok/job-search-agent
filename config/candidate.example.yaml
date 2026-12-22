@@ -1,0 +1,66 @@
+# Example candidate profile schema (DO NOT put real personal data in this file).
+# When a user uploads their CV in chat, the agent extracts these fields automatically.
+# To persist a personal profile locally, save it to config/candidate.yaml (gitignored).
+
+# Where the candidate data was loaded from ("uploaded_in_chat" or a local file path)
+cv_source: "uploaded_in_chat"
+
+# Basic location, work rights, and language details
+basic_info:
+  name: "Example Candidate"
+  location: "Thessaloniki, Greece"
+  work_authorization: ["Greece", "EU"]
+  languages: ["Greek (Native)", "English (Fluent)"]
+
+# Current career stage used for the Experience / Seniority filter and score (15%)
+seniority_profile:
+  current_level: "graduate"
+  years_of_experience: 0
+  availability: "immediate"
+
+# Academic background used for the Education criterion (10%)
+education:
+  - degree: "BSc"
+    field: "Computer Science"
+    institution: "Example University"
+    status: "final_year"
+    relevant_coursework:
+      - "Algorithms & Data Structures"
+      - "Software Engineering"
+      - "Machine Learning"
+      - "Databases"
+
+# Categorized technical skills used for the Technical Skills criterion (30%)
+skills:
+  programming_languages: ["Python", "Java", "SQL", "JavaScript"]
+  frameworks_and_libraries: ["FastAPI", "Spring Boot", "React", "pandas", "scikit-learn"]
+  ai_and_data: ["LLMs", "NLP", "REST APIs", "Data Analysis"]
+  databases: ["PostgreSQL", "SQLite"]
+  tools_and_platforms: ["Git", "Docker", "Linux"]
+
+# Academic or personal projects used for the Relevant Projects criterion (20%)
+projects:
+  - name: "Task Management REST API"
+    summary: "Built a backend service with authentication, CRUD endpoints, and automated tests."
+    tech_stack: ["Python", "FastAPI", "PostgreSQL", "Docker"]
+    domain: "Backend / Software Engineering"
+  - name: "Document Classification Pipeline"
+    summary: "Trained and evaluated a text classifier to categorize support tickets."
+    tech_stack: ["Python", "pandas", "scikit-learn"]
+    domain: "AI / Machine Learning / Data"
+
+# Optional past roles (internship, thesis lab, or part-time work)
+experience:
+  - role: "Software Engineering Intern"
+    organization: "Example Tech Lab"
+    duration: "3 months"
+    highlights:
+      - "Developed REST endpoints and unit tests in Python."
+      - "Collaborated using Git pull requests and code reviews."
+
+# Preferred day-to-day responsibilities used for the Role Responsibilities criterion (20%)
+role_interests:
+  - "Building and maintaining backend APIs and services"
+  - "Developing applied AI/ML features and LLM workflows"
+  - "Working with data pipelines and SQL databases"
+  - "Contributing to full-stack web applications"

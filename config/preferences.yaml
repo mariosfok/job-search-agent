@@ -1,0 +1,57 @@
+# Default search preferences for the Job Search Agent Skill.
+# Edit these values to customize cities, work modes, seniority, fields, and report settings.
+
+# Target cities and remote eligibility regions
+locations:
+  primary: ["Thessaloniki, Greece"]
+  # Add more cities here, for example: ["Athens, Greece", "Remote"]
+  additional: []
+  remote_regions: ["Greece", "European Union"]
+
+# Allowed work arrangements
+work_modes:
+  allowed: ["remote", "hybrid", "on-site"]
+  # Ensures hybrid/on-site roles are only kept if they are in primary or additional locations
+  on_site_only_in_target_locations: true
+
+# Seniority guardrails applied as hard filters before scoring
+seniority:
+  allowed: ["internship", "graduate", "junior", "entry-level"]
+  excluded: ["mid-level", "senior", "staff", "principal", "lead", "manager", "director", "architect"]
+  # Reject roles that ask for more years of experience than this threshold, even if titled "Junior"
+  max_required_years_experience: 2
+
+# Contract types ordered by preference
+employment:
+  preferred: ["full-time"]
+  acceptable: ["internship", "part-time"]
+  excluded: ["freelance", "volunteer"]
+
+# Pay requirements
+compensation:
+  paid_only: true
+  exclude_unpaid_internships: true
+
+# Maximum allowed age (in days) since the job was posted
+freshness:
+  max_age_days: 7
+
+# Target technical domains and non-technical roles to filter out
+fields:
+  target: ["AI", "Machine Learning", "Python", "Backend", "Java", "Full-stack", "Software Engineering", "Data"]
+  excluded_roles: ["sales", "marketing", "customer support", "helpdesk", "non-technical"]
+
+# Source discovery order and link preference
+sources:
+  priority_order: ["company_career_pages", "job_boards", "linkedin"]
+  prefer_direct_application_links: true
+
+# Execution modes and report ranking thresholds
+report:
+  modes: ["weekly", "on-demand"]
+  max_jobs: 15
+  min_score: 60
+  thresholds:
+    excellent: 85
+    good: 75
+    potential: 60
